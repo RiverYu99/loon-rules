@@ -1,0 +1,11 @@
+DOMAIN-SUFFIX,brew.sh
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,docker.io
+DOMAIN,hub.docker.com
+DOMAIN,auth.docker.com
+DOMAIN,login.docker.com
+DOMAIN,api.docker.com
+DOMAIN,production.cloudflare.docker.com
+DOMAIN,production.cloudfront.docker.com
+DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
